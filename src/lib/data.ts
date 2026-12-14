@@ -149,7 +149,7 @@ const projectsData: Project[] = [
       { label: "Entregas y panel del repartidor", value: "Implementado" },
       { label: "Recomendaciones con IA", value: "Implementado" },
       { label: "Aplicación móvil (Flutter)", value: "Funcional" },
-      { label: "Despliegue en producción", value: "Pendiente" },
+      { label: "Despliegue en producción", value: "En línea" },
     ],
     machineLearning:
       "El sistema analiza el historial de ventas y el stock de cada producto para detectar los de menor rotación. A partir de ese análisis, una IA genera recomendaciones de descuento con su justificación, nivel de confianza y riesgo; si el servicio de IA no está disponible, se usa un análisis local de respaldo. El administrador decide qué recomendaciones aplicar.",
@@ -179,7 +179,7 @@ const projectsData: Project[] = [
     ],
     cardTechnologies: ["Next.js", "NestJS", "PostgreSQL", "Prisma", "IA"],
     cardBadges: ["Proyecto colaborativo"],
-    demoUrl: "https://divinohouse.shop/",
+    websiteUrl: "https://divinohouse.shop/",
     featured: true,
   },
 ];

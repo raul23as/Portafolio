@@ -78,6 +78,17 @@ export default async function ProjectDetailPage({ params }: Props) {
           {project.title}
         </h1>
 
+        {project.websiteUrl && (
+          <a
+            href={project.websiteUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="mb-6 inline-block rounded-lg bg-blue-600 px-6 py-3 font-semibold text-white transition hover:bg-blue-700"
+          >
+            Abrir web
+          </a>
+        )}
+
         <div className="relative mb-8 h-96 w-full overflow-hidden rounded-lg">
           <Image
             src={project.image}

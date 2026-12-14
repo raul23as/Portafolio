@@ -29,6 +29,7 @@ export interface Project {
     cardTechnologies?: string[];
     cardBadges?: string[];
     demoUrl?: string;
+    websiteUrl?: string;
     githubUrl?: string;
     repositoryLinks?: { label: string; url: string; ariaLabel: string }[];
     featured: boolean;
