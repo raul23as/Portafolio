@@ -9,7 +9,7 @@ type Props = {
 };
 
 const legacySlugs: Record<string, string> = {
-  "ecommerce-platform": "metro-lima-go",
+  "ecommerce-platform": "divino-house",
   "task-manager": "smart-sales-analytics",
   "weather-dashboard": "divino-house",
 };
@@ -123,6 +123,21 @@ export default async function ProjectDetailPage({ params }: Props) {
           </section>
         )}
 
+        {project.achievements && (
+          <section className="mb-8">
+            <h2 className="mb-3 text-2xl font-bold text-gray-900">
+              Logros del proyecto
+            </h2>
+            <ul className="list-disc space-y-2 pl-6 text-gray-700">
+              {project.achievements.map((achievement) => (
+                <li key={achievement} className="leading-relaxed">
+                  {achievement}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
         {project.architecture && (
           <section className="mb-8">
             <h2 className="mb-3 text-2xl font-bold text-gray-900">
@@ -210,7 +225,7 @@ export default async function ProjectDetailPage({ params }: Props) {
         {project.machineLearning && (
           <section className="mb-8">
             <h2 className="mb-3 text-2xl font-bold text-gray-900">
-              Machine Learning aplicado a ventas
+              IA aplicada a ventas
             </h2>
             <p className="leading-relaxed text-gray-700">
               {project.machineLearning}

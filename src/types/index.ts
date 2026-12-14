@@ -5,6 +5,7 @@ export interface Project {
     detailDescription?: string;
     objective?: string;
     problemSolution?: string;
+    achievements?: string[];
     features?: { title: string; description: string }[];
     featuresTitle?: string;
     modules?: { title: string; items: string[] }[];

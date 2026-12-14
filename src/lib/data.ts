@@ -2,59 +2,6 @@ import type { Project } from "@/types";
 
 const projectsData: Project[] = [
   {
-    slug: "metro-lima-go",
-    title: "MetroLima GO",
-    description:
-      "Aplicación móvil para consultar estaciones, rutas y horarios del Metro de Lima.",
-    detailDescription:
-      "MetroLima GO es una aplicación móvil desarrollada con Android Studio, Kotlin y Jetpack Compose. Está diseñada para ayudar a ciudadanos y visitantes a consultar información sobre estaciones, rutas y horarios, además de planificar recorridos dentro del Metro de Lima y otros servicios de transporte integrados.",
-    objective:
-      "Brindar una experiencia rápida, visual e intuitiva para planificar viajes y consultar información útil del sistema de transporte de Lima.",
-    features: [
-      {
-        title: "Consulta de estaciones",
-        description:
-          "Permite visualizar estaciones con su nombre, línea, distrito y horarios.",
-      },
-      {
-        title: "Planificación de rutas",
-        description:
-          "Permite seleccionar un punto de origen y destino para mostrar un recorrido simulado.",
-      },
-      {
-        title: "Datos externos",
-        description:
-          "Utiliza información obtenida mediante una API o un archivo JSON remoto.",
-      },
-      {
-        title: "Modo claro y oscuro",
-        description: "Permite personalizar la apariencia de la aplicación.",
-      },
-      {
-        title: "Cambio de idioma",
-        description: "Ofrece contenido en español e inglés.",
-      },
-    ],
-    participation:
-      "Participé en la implementación de componentes de la interfaz de usuario y en la navegación entre las diferentes pantallas de la aplicación, utilizando Jetpack Compose y Navigation Compose.",
-    collaborative: true,
-    image: "/images/metro-lima-go.jpeg",
-    imageAlt: "Vista de la aplicación móvil MetroLima GO",
-    technologies: [
-      "Kotlin",
-      "Jetpack Compose",
-      "Room",
-      "Retrofit",
-      "Coroutines",
-      "Navigation Compose",
-      "Material Design 3",
-    ],
-    cardTechnologies: ["Kotlin", "Jetpack Compose", "Room", "Retrofit"],
-    demoUrl: "https://youtu.be/ltviFPj-nVA",
-    githubUrl: "https://github.com/Fabrizio-dev00/MetroLimaGO",
-    featured: true,
-  },
-  {
     slug: "smart-sales-analytics",
     title: "Smart Sales Analytics",
     description:
@@ -148,13 +95,18 @@ const projectsData: Project[] = [
     slug: "divino-house",
     title: "Divino House",
     description:
-      "Plataforma full-stack para la gestión administrativa y comercial de una mueblería, con catálogo, cotizaciones, pedidos y arquitectura preparada para ecommerce.",
+      "Plataforma full-stack para una mueblería: controla stock, cuentas y entregas con validación del repartidor, e incorpora una IA que recomienda cómo vender los productos de menor rotación.",
     detailDescription:
-      "Divino House es una plataforma web full-stack desarrollada para digitalizar la gestión comercial y operativa de una empresa dedicada a la venta y fabricación de muebles. El sistema está diseñado para centralizar la administración de productos, categorías, usuarios, cotizaciones personalizadas, pedidos, pagos, entregas y procesos de producción. La solución combina un frontend desarrollado con Next.js y un backend construido con NestJS, Prisma ORM y PostgreSQL. Actualmente, el proyecto cuenta con una base sólida orientada principalmente al panel administrativo. La experiencia de compra para clientes, la tienda online y la incorporación de Machine Learning aplicado al análisis de ventas forman parte de la etapa actual y futura de desarrollo.",
+      "Divino House es una plataforma web full-stack desarrollada para digitalizar la gestión comercial y operativa de una empresa dedicada a la venta y fabricación de muebles. El sistema está diseñado para centralizar la administración de productos, categorías, usuarios, cotizaciones personalizadas, pedidos, pagos, entregas y procesos de producción. La solución combina un frontend en Next.js, un backend en NestJS con Prisma ORM y PostgreSQL, y una aplicación móvil en Flutter para clientes y repartidores. Además, incorpora una IA que analiza las ventas y el stock para recomendar acciones sobre los productos menos vendidos.",
     objective:
       "Crear una plataforma escalable que permita organizar las operaciones internas de una mueblería y, progresivamente, ofrecer una experiencia de comercio electrónico para la venta y personalización de muebles.",
     problemSolution:
       "Una mueblería puede manejar productos, cotizaciones personalizadas, pedidos, pagos, producción y entregas mediante procesos separados o manuales. Esto dificulta el seguimiento de cada venta y reduce la visibilidad de las operaciones del negocio. Divino House propone centralizar estos procesos en una plataforma web, proporcionando herramientas administrativas para el equipo interno y preparando una experiencia digital para los futuros clientes de la tienda.",
+    achievements: [
+      "Optimicé la gestión del personal de reparto: cada entrega se asigna a un repartidor y solo se da por cerrada cuando él la valida con fotos, firma en pantalla y ubicación.",
+      "Centralicé en una sola plataforma el control de stock y de las cuentas de la empresa (pedidos, pagos y cuentas entrantes), reemplazando procesos manuales y separados.",
+      "Integré una IA que identifica los productos menos vendidos y recomienda descuentos para impulsar su venta; el administrador aprueba o rechaza cada recomendación.",
+    ],
     featuresTitle: "Módulos del sistema",
     modules: [
       {
@@ -175,7 +127,7 @@ const projectsData: Project[] = [
       },
       {
         title: "Operaciones",
-        items: ["Programación y seguimiento de entregas", "Gestión de direcciones", "Generación de órdenes de producción", "Estados del proceso de fabricación", "Control de fechas estimadas y reales"],
+        items: ["Programación y seguimiento de entregas", "Asignación de entregas a repartidores", "Validación de la entrega con fotos, firma y ubicación", "Reporte de incidencias en ruta", "Gestión de direcciones", "Generación de órdenes de producción", "Estados del proceso de fabricación", "Control de fechas estimadas y reales"],
       },
       {
         title: "Experiencia del cliente",
@@ -185,18 +137,22 @@ const projectsData: Project[] = [
         title: "Panel administrativo",
         items: ["Administración de usuarios", "Gestión de roles y permisos", "Administración de productos y categorías", "Gestión de materiales", "Control de cotizaciones y pedidos", "Visualización de reportes y operaciones"],
       },
+      {
+        title: "Recomendaciones con IA",
+        items: ["Análisis de ventas y stock por producto", "Detección de productos de baja rotación", "Sugerencia de descuentos con nivel de confianza y riesgo", "Aprobación o rechazo por parte del administrador", "Control de uso y costo de la IA"],
+      },
     ],
     statusDescription:
-      "Divino House se encuentra actualmente en desarrollo. El panel administrativo representa la parte más avanzada del sistema y permite construir la base para la gestión interna del negocio. La siguiente etapa contempla completar la vista orientada al cliente, incorporando el catálogo público, la experiencia de compra, el carrito y el flujo de ventas online.",
+      "El panel administrativo, el módulo de entregas con validación del repartidor, el control de stock y las recomendaciones con IA ya están implementados. La aplicación móvil cubre catálogo, carrito, cuenta del cliente y panel del repartidor.",
     projectStatus: [
-      { label: "Panel administrativo", value: "En desarrollo avanzado" },
-      { label: "Backend y base de datos", value: "Base implementada" },
-      { label: "Tienda para clientes", value: "En desarrollo" },
-      { label: "Machine Learning", value: "En desarrollo" },
+      { label: "Panel administrativo", value: "Implementado" },
+      { label: "Entregas y panel del repartidor", value: "Implementado" },
+      { label: "Recomendaciones con IA", value: "Implementado" },
+      { label: "Aplicación móvil (Flutter)", value: "Funcional" },
       { label: "Despliegue en producción", value: "Pendiente" },
     ],
     machineLearning:
-      "El proyecto contempla la incorporación de Machine Learning para analizar información histórica de ventas y generar herramientas que apoyen la toma de decisiones comerciales. Este módulo se encuentra actualmente en desarrollo y forma parte de la evolución analítica de la plataforma.",
+      "El sistema analiza el historial de ventas y el stock de cada producto para detectar los de menor rotación. A partir de ese análisis, una IA genera recomendaciones de descuento con su justificación, nivel de confianza y riesgo; si el servicio de IA no está disponible, se usa un análisis local de respaldo. El administrador decide qué recomendaciones aplicar.",
     architectureTitle: "Arquitectura del proyecto",
     architecture: {
       summary:
@@ -204,29 +160,31 @@ const projectsData: Project[] = [
       steps: ["Frontend Next.js", "API REST con NestJS", "Prisma ORM", "PostgreSQL"],
     },
     participation:
-      "Participé en el desarrollo de Divino House como parte de un equipo académico, colaborando en la construcción de una plataforma full-stack orientada a la gestión administrativa y comercial de una mueblería. El trabajo comprende la integración de interfaces, servicios backend, base de datos y módulos asociados a las operaciones del negocio.",
+      "Participé en el desarrollo de Divino House como parte de un equipo académico, colaborando en la construcción de una plataforma full-stack para la gestión administrativa y comercial de una mueblería. Mi trabajo incluyó la integración de interfaces, servicios backend, base de datos y los módulos de entregas, stock, cuentas e IA.",
     projectLabel: "Proyecto colaborativo",
     image: "/projects/divino-house-admin.jpeg",
     imageAlt: "Panel administrativo de Divino House",
     technologies: [
       "Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Axios", "React Hook Form", "Zod", "Lucide React", "Recharts",
       "NestJS 11", "Node.js", "Prisma ORM", "API REST", "JWT", "Passport", "Swagger", "Nodemailer", "Class Validator", "Class Transformer",
-      "PostgreSQL", "Handlebars", "Git", "GitHub",
+      "PostgreSQL", "Flutter", "OpenAI API", "Handlebars", "Git", "GitHub",
     ],
     technologyGroups: [
       { title: "Frontend", technologies: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS", "Axios", "React Hook Form", "Zod", "Lucide React", "Recharts"] },
       { title: "Backend", technologies: ["NestJS 11", "Node.js", "TypeScript", "Prisma ORM", "API REST", "JWT", "Passport", "Swagger", "Nodemailer", "Class Validator", "Class Transformer"] },
       { title: "Base de datos", technologies: ["PostgreSQL"] },
+      { title: "Móvil", technologies: ["Flutter"] },
+      { title: "IA", technologies: ["OpenAI API"] },
       { title: "Otros", technologies: ["Handlebars", "Git", "GitHub"] },
     ],
-    cardTechnologies: ["Next.js", "NestJS", "TypeScript", "PostgreSQL", "Prisma"],
-    cardBadges: ["En desarrollo", "Proyecto colaborativo"],
+    cardTechnologies: ["Next.js", "NestJS", "PostgreSQL", "Prisma", "IA"],
+    cardBadges: ["Proyecto colaborativo"],
     githubUrl: "https://github.com/Tecsupsoft/tfc-2026-01-grupo-grupo19",
-    featured: false,
+    featured: true,
   },
 ];
 
-const projectOrder = ["smart-sales-analytics", "divino-house", "metro-lima-go"];
+const projectOrder = ["smart-sales-analytics", "divino-house"];
 
 export const projects = [...projectsData].sort(
   (a, b) => projectOrder.indexOf(a.slug) - projectOrder.indexOf(b.slug),
