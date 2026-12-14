@@ -179,7 +179,7 @@ const projectsData: Project[] = [
     ],
     cardTechnologies: ["Next.js", "NestJS", "PostgreSQL", "Prisma", "IA"],
     cardBadges: ["Proyecto colaborativo"],
-    githubUrl: "https://github.com/Tecsupsoft/tfc-2026-01-grupo-grupo19",
+    demoUrl: "https://divinohouse.shop/",
     featured: true,
   },
 ];
